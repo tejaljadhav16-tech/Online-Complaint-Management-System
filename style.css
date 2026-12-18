@@ -1,0 +1,173 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f1f5f9;
+    color: #263445;
+    padding: 25px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 25px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+h1 {
+    text-align: center;
+    color: #174ea6;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #174ea6;
+    margin-bottom: 18px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 30px;
+}
+
+.forms {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.form-box {
+    background: #f8fafc;
+    border: 1px solid #dbe3ee;
+    padding: 25px;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0 16px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+    background: white;
+}
+
+textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+label {
+    font-weight: bold;
+}
+
+button {
+    background: #1765c1;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #104b91;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    gap: 10px;
+}
+
+.topbar h2 {
+    margin: 0;
+}
+
+.logout {
+    background: #dc3545;
+    color: white;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+}
+
+.logout:hover {
+    background: #b02a37;
+}
+
+.message {
+    background: #e0f2fe;
+    color: #075985;
+    padding: 14px;
+    margin: 15px 0;
+    border-radius: 6px;
+    overflow-wrap: anywhere;
+}
+
+.table-container {
+    overflow-x: auto;
+    margin-top: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 750px;
+}
+
+th {
+    background: #174ea6;
+    color: white;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #dbe3ee;
+    text-align: left;
+}
+
+td {
+    overflow-wrap: anywhere;
+}
+
+tr:nth-child(even) {
+    background: #f1f5f9;
+}
+
+td button {
+    margin-top: 5px;
+}
+
+@media (max-width: 700px) {
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        padding: 18px;
+        margin: 10px auto;
+    }
+
+    .forms {
+        grid-template-columns: 1fr;
+    }
+
+    .topbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
